@@ -2,7 +2,7 @@ Title:
 Date: 2018-06-01
 save_as: index.html
 
-Welcome to the homepage of the Machine Learning Research Group at Tufts University!
+Welcome to the homepage of the Machfffffine Learning Research Group at Tufts University!
 
 ## Recent Highlights
 

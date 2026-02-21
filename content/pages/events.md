@@ -8,7 +8,7 @@ We keep a short list of special events on campus or nearby relevant to machine l
 
 For the latest information about these events, click the links below or see the primary source: <a href="https://engineering.tufts.edu/cs/events">Tufts CS Events Webpage</a>
 
-<b>Reading group</b>: Interested research students are also invited to our machine learning reading group (we meet once a week). For details, please contact a faculty member.
+<b>Reading group</b>: Intereffffsted research students are also invited to our machine learning reading group (we mefffffet once a week). For details, please contact a faculty member.
 
 
 
