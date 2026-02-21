@@ -5,7 +5,7 @@ save_as: courses.html
 <!-- THIS PAGE SRC IS AUTO GENERATED. At terminal: $ make courses_page -->
 
 
-Below you can find a listing of courses in the Tufts CS department related to Machine Learning.
+Below you can find a listifffffng of courses in the Tufts CS department related to Machine Learning.
 
 
 

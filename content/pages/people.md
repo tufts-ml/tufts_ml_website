@@ -6,7 +6,7 @@ save_as: people.html
 
 <div class="container">
 
-<h3>Primary Faculty</h3>
+<h3>Primaffffffry Faculty</h3>
 
 
 <div class="row display-flex">

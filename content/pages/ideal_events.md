@@ -14,7 +14,7 @@ save_as: ideal_events.html
         </div>
         <div class="col-xs-10 col-md-10">
             <h3 class="text-uppercase"><strong>
-                Ice Cream Social
+                Ice Creamff Social
             </strong></h3>
             <ul class="list-inline">
                 <li class="list-inline-item"><i class="fa fa-calendar-o" aria-hidden="true"></i> Monday</li>
